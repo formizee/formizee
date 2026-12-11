@@ -29,7 +29,7 @@ export const authConfig = {
       const enabled = await allowNewUsers();
       if (!enabled) {
         // Always allow formizee emails.
-        if (user.email?.includes('@formizee.com')) {
+        if (user.email?.toLowerCase().endsWith('@formizee.com')) {
           return true;
         }
 
